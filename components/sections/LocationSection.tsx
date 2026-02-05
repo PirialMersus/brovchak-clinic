@@ -56,16 +56,18 @@ export default function LocationSection() {
                                     </div>
 
                                     {/* Placeholder for map - you can integrate Google Maps later */}
-                                    <div className={styles.mapPlaceholder}>
-                                        <div className={styles.mapIcon}>🗺️</div>
-                                        <a
-                                            href={location.mapUrl}
-                                            target="_blank"
-                                            rel="noopener noreferrer"
-                                            className={styles.viewMapLink}
-                                        >
-                                            Відкрити на Google Maps
-                                        </a>
+                                    {/* Google Maps Embed */}
+                                    <div className={styles.mapContainer}>
+                                        <iframe
+                                            src={location.embedUrl}
+                                            width="100%"
+                                            height="300"
+                                            style={{ border: 0, borderRadius: "var(--radius-md)" }}
+                                            allowFullScreen
+                                            loading="lazy"
+                                            referrerPolicy="no-referrer-when-downgrade"
+                                            title={location.name}
+                                        ></iframe>
                                     </div>
                                 </div>
                             </Card>

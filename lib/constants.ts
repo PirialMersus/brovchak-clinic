@@ -37,6 +37,7 @@ export const LOCATIONS = [
     metro: "Голосіївська (500м, 5-7 хв пішки)",
     coordinates: { lat: 50.3965, lng: 30.4907 },
     mapUrl: "https://maps.google.com/?q=Yasynuvatskyi+Lane+11+Kyiv",
+    embedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2542.70451479843!2d30.505848800000006!3d50.4093442!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4cf2e45e27d8b%3A0x226fb3122b92660c!2sYasynuvats'kyi%20Ln%2C%2011%2C%20Kyiv%2C%2003069!5e0!3m2!1sen!2sua!4v1770318563362!5m2!1sen!2sua",
   },
   {
     id: 2,
@@ -45,6 +46,7 @@ export const LOCATIONS = [
     metro: "Васильківська (800м), Деміївська (1.6 км)",
     coordinates: { lat: 50.3936, lng: 30.4872 },
     mapUrl: "https://maps.google.com/?q=Vasylkivska+St+18+Kyiv",
+    embedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2543.433504507399!2d30.500707499999997!3d50.395758099999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4c8cec36c7c8b%3A0x3cad254d500d1c64!2sVasylkivska%20St%2C%2018%2C%20Kyiv%2C%2003040!5e0!3m2!1sen!2sua!4v1770318249912!5m2!1sen!2sua",
   },
 ];
 
@@ -67,7 +69,7 @@ export const TEAM = [
     ],
     badge: "Головний лікар",
     description: "Основний напрямок: лікування зубів під мікроскопом, лікування та перелікування кореневих каналів, реставрації зубів, зубозберігаючі маніпуляції та операції, протезування зубів, дентальна хірургія, імплантація зубів.",
-    image: "/images/team/oleksiy-brovchak.jpg",
+    image: "/brovchak-clinic/images/team/oleksiy-brovchak.jpg",
     social: {
       instagram: "https://www.instagram.com/dr.brovchak_alexey/",
       facebook: "https://www.facebook.com/people/%D0%91%D1%80%D0%BE%D0%B2%D1%87%D0%B0%D0%BA-%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D1%96%D0%B9/pfbid0wgo2iGtmSuqEbFz4DBMskvNwVYk6yc4ECFxRF4ypJLqWM9dqgWipYryiXWqZ7Hfpl/",
@@ -81,7 +83,7 @@ export const TEAM = [
     specialties: ["Дитячий стоматолог", "Стоматолог-гігієніст"],
     badge: "Стоматолог-терапевт",
     description: "Основний напрямок: лікування зубів, лікування ясен, лікування карієсу, заміна старих пломб, реставрації зубів, професійна чистка зубів.",
-    image: "/images/team/kateryna-brovchak.jpg",
+    image: "/brovchak-clinic/images/team/kateryna-brovchak.jpg",
   },
   {
     id: 3,
@@ -91,7 +93,7 @@ export const TEAM = [
     specialties: ["Імплантолог", "Хірург"],
     badge: "Стоматолог хірург",
     description: "Основний напрямок: видалення та імплантація зубів, зубозберігаючі маніпуляції та операції, пластика ясен та кісткова пластика, підготовка кістки до імплантації.",
-    image: "/images/team/oleksandr-glushchenko.jpg",
+    image: "/brovchak-clinic/images/team/oleksandr-glushchenko.jpg",
   },
 ];
 
@@ -323,8 +325,8 @@ export const PORTFOLIO = [
     category: "veneers",
     title: "Встановлення керамічних вінірів",
     description: "Комплексне відновлення усмішки керамічними вінірами. Корекція форми та кольору.",
-    before: "/images/portfolio/veneers-before-after.jpg",
-    after: "/images/portfolio/veneers-before-after.jpg",
+    before: "/brovchak-clinic/images/portfolio/veneers-before-after.jpg",
+    after: "/brovchak-clinic/images/portfolio/veneers-before-after.jpg",
     isComposite: true,
   },
   {
@@ -332,8 +334,8 @@ export const PORTFOLIO = [
     category: "implants",
     title: "Імплантація та протезування",
     description: "Відновлення жувальної ефективності та естетики за допомогою імплантації.",
-    before: "/images/portfolio/implants-before-after.jpg",
-    after: "/images/portfolio/implants-before-after.jpg",
+    before: "/brovchak-clinic/images/portfolio/implants-before-after.jpg",
+    after: "/brovchak-clinic/images/portfolio/implants-before-after.jpg",
     isComposite: true,
   },
   {
@@ -341,8 +343,8 @@ export const PORTFOLIO = [
     category: "restoration",
     title: "Художня реставрація",
     description: "Естетичне відновлення фронтальної групи зубів.",
-    before: "/images/portfolio/restoration-before-after.jpg",
-    after: "/images/portfolio/restoration-before-after.jpg",
+    before: "/brovchak-clinic/images/portfolio/restoration-before-after.jpg",
+    after: "/brovchak-clinic/images/portfolio/restoration-before-after.jpg",
     isComposite: true,
   },
   {
@@ -350,8 +352,8 @@ export const PORTFOLIO = [
     category: "whitening",
     title: "Відбілювання Magic Smile",
     description: "Результат професійного відбілювання зубів.",
-    before: "/images/portfolio/whitening-before-after.jpg",
-    after: "/images/portfolio/whitening-before-after.jpg",
+    before: "/brovchak-clinic/images/portfolio/whitening-before-after.jpg",
+    after: "/brovchak-clinic/images/portfolio/whitening-before-after.jpg",
     isComposite: true,
   },
 ];

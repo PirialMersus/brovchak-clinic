@@ -1,0 +1,102 @@
+.filterContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-xl);
+}
+
+.filterButton {
+    background-color: var(--color-pure-white);
+    border: 2px solid var(--color-light-gray);
+    padding: 0.6rem 1.2rem;
+    border-radius: 30px;
+    font-weight: 600;
+    color: var(--color-charcoal);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.filterButton:hover {
+    border-color: var(--color-soft-blue);
+    color: var(--color-soft-blue);
+}
+
+.filterButton.active {
+    background-color: var(--color-soft-blue);
+    border-color: var(--color-soft-blue);
+    color: var(--color-pure-white);
+    box-shadow: var(--shadow-sm);
+}
+
+.portfolioGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+    gap: var(--spacing-xl);
+}
+
+.portfolioItem {
+    background-color: var(--color-pure-white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition-medium);
+}
+
+.portfolioItem:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.imageCard {
+    width: 100%;
+}
+
+.imageCard img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+}
+
+.itemInfo {
+    padding: var(--spacing-lg);
+}
+
+.itemInfo h3 {
+    font-size: 1.25rem;
+    color: var(--color-deep-blue);
+    margin-bottom: var(--spacing-xs);
+}
+
+.itemInfo p {
+    font-size: 0.95rem;
+    color: var(--color-charcoal);
+    opacity: 0.8;
+    line-height: 1.6;
+}
+
+.noResults {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: var(--spacing-xl);
+    background-color: var(--color-medical-white);
+    border-radius: var(--radius-lg);
+    color: var(--color-charcoal);
+    font-style: italic;
+}
+
+@media (max-width: 1024px) {
+    .portfolioGrid {
+        grid-template-columns: 1fr;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .filterButton {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.875rem;
+    }
+}

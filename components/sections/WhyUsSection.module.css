@@ -1,0 +1,40 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--spacing-sm);
+    min-height: 160px;
+}
+
+.icon {
+    font-size: 3rem;
+    margin-bottom: var(--spacing-xs);
+}
+
+.title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--color-deep-blue);
+    margin-bottom: var(--spacing-xs);
+}
+
+.description {
+    font-size: 0.9375rem;
+    color: var(--color-charcoal);
+    opacity: 0.8;
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+}

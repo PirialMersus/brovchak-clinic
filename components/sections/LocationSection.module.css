@@ -1,0 +1,140 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: var(--spacing-xl);
+    margin-bottom: var(--spacing-3xl);
+}
+
+.locationCard {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.locationInfo h3 {
+    font-size: 1.5rem;
+    color: var(--color-deep-blue);
+    margin-bottom: var(--spacing-md);
+}
+
+.address,
+.metro {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: var(--spacing-sm);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.icon {
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.routeButton {
+    display: inline-block;
+    margin-top: var(--spacing-sm);
+    padding: 0.75rem 1.5rem;
+    background-color: var(--color-soft-blue);
+    color: var(--color-pure-white);
+    text-decoration: none;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    transition: all var(--transition-fast);
+}
+
+.routeButton:hover {
+    background-color: var(--color-deep-blue);
+    transform: translateY(-2px);
+}
+
+/* Map Placeholder */
+.mapPlaceholder {
+    background: linear-gradient(135deg, var(--color-medical-white) 0%, var(--color-light-gray) 100%);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-xl);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+    min-height: 200px;
+}
+
+.mapIcon {
+    font-size: 3rem;
+    opacity: 0.5;
+}
+
+.viewMapLink {
+    color: var(--color-soft-blue);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color var(--transition-fast);
+}
+
+.viewMapLink:hover {
+    color: var(--color-deep-blue);
+}
+
+/* Contact Info */
+.contactInfo {
+    margin-top: var(--spacing-3xl);
+    padding: var(--spacing-xl);
+    background: linear-gradient(135deg, var(--color-deep-blue) 0%, var(--color-soft-blue) 100%);
+    border-radius: var(--radius-lg);
+    color: var(--color-pure-white);
+}
+
+.contactGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.contactItem {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+}
+
+.contactIcon {
+    font-size: 2rem;
+    flex-shrink: 0;
+}
+
+.contactItem h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-pure-white);
+    margin-bottom: var(--spacing-xs);
+}
+
+.contactItem a {
+    color: var(--color-pure-white);
+    text-decoration: none;
+    opacity: 0.9;
+    transition: opacity var(--transition-fast);
+}
+
+.contactItem a:hover {
+    opacity: 1;
+}
+
+.contactItem p {
+    font-size: 0.9375rem;
+    margin-bottom: 0.25rem;
+    opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+
+    .contactGrid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,116 @@
+.servicesContainer {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: var(--spacing-xl);
+    align-items: start;
+}
+
+.categoryNav {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+    background-color: var(--color-medical-white);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-lg);
+    position: sticky;
+    top: 100px;
+}
+
+.categoryButton {
+    background: none;
+    border: none;
+    padding: 1rem;
+    text-align: left;
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--color-charcoal);
+    cursor: pointer;
+    border-radius: var(--radius-sm);
+    transition: all var(--transition-fast);
+    border-left: 4px solid transparent;
+}
+
+.categoryButton:hover {
+    background-color: rgba(62, 146, 204, 0.1);
+    color: var(--color-soft-blue);
+}
+
+.categoryButton.active {
+    background-color: var(--color-pure-white);
+    color: var(--color-deep-blue);
+    font-weight: 700;
+    border-left-color: var(--color-soft-blue);
+    box-shadow: var(--shadow-sm);
+}
+
+.contentArea {
+    min-height: 400px;
+}
+
+.servicesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.serviceCard {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: var(--spacing-md) !important;
+}
+
+.serviceContent {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.serviceIcon {
+    color: var(--color-mint-green);
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+.serviceText {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--color-charcoal);
+}
+
+@media (max-width: 1024px) {
+    .servicesContainer {
+        grid-template-columns: 1fr;
+    }
+
+    .categoryNav {
+        flex-direction: row;
+        overflow-x: auto;
+        padding: var(--spacing-sm);
+        position: static;
+        white-space: nowrap;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .categoryNav::-webkit-scrollbar {
+        display: none;
+    }
+
+    .categoryButton {
+        padding: 0.75rem 1.25rem;
+        border-left: none;
+        border-bottom: 3px solid transparent;
+    }
+
+    .categoryButton.active {
+        border-bottom-color: var(--color-soft-blue);
+    }
+}
+
+@media (max-width: 768px) {
+    .servicesGrid {
+        grid-template-columns: 1fr;
+    }
+}

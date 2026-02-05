@@ -1,0 +1,103 @@
+.faqList {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.faqItem {
+    background-color: var(--color-pure-white);
+    border-radius: var(--radius-md);
+    border: 2px solid var(--color-light-gray);
+    overflow: hidden;
+    transition: all var(--transition-fast);
+}
+
+.faqItem:hover {
+    border-color: var(--color-soft-blue);
+    box-shadow: var(--shadow-sm);
+}
+
+.question {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-md);
+    padding: var(--spacing-lg);
+    background: none;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    transition: all var(--transition-fast);
+}
+
+.question:hover {
+    background-color: var(--color-medical-white);
+}
+
+.question.active {
+    background: linear-gradient(135deg,
+            var(--color-soft-blue),
+            var(--color-mint-green));
+}
+
+.questionText {
+    font-family: var(--font-heading);
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--color-deep-blue);
+}
+
+.question.active .questionText {
+    color: var(--color-pure-white);
+}
+
+.icon {
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: var(--color-soft-blue);
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-medical-white);
+    border-radius: 50%;
+    transition: all var(--transition-fast);
+}
+
+.question.active .icon {
+    background-color: var(--color-pure-white);
+    color: var(--color-soft-blue);
+    transform: rotate(180deg);
+}
+
+.answer {
+    overflow: hidden;
+    background-color: var(--color-medical-white);
+}
+
+.answer p {
+    padding: 0 var(--spacing-lg) var(--spacing-lg);
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--color-charcoal);
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .questionText {
+        font-size: 1rem;
+    }
+
+    .question {
+        padding: var(--spacing-md);
+    }
+
+    .answer p {
+        padding: 0 var(--spacing-md) var(--spacing-md);
+    }
+}

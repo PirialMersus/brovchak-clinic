@@ -1,0 +1,135 @@
+.teamGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: var(--spacing-xl);
+}
+
+.doctorCard {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 0 !important;
+}
+
+.imageWrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+}
+
+.imagePlaceholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--color-deep-blue) 0%, var(--color-soft-blue) 100%);
+    display: flex;
+    align-items: flex-end;
+    padding: var(--spacing-md);
+}
+
+.doctorImage {
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.doctorCard:hover .doctorImage {
+    transform: scale(1.05);
+}
+
+.titleBadge {
+    position: absolute;
+    bottom: var(--spacing-md);
+    left: var(--spacing-md);
+    z-index: 2;
+    background-color: var(--color-mint-green);
+    color: var(--color-pure-white);
+    padding: 0.4rem 0.8rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    box-shadow: var(--shadow-sm);
+}
+
+.doctorInfo {
+    padding: var(--spacing-lg);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.doctorInfo h3 {
+    font-size: 1.5rem;
+    color: var(--color-deep-blue);
+    margin-bottom: 0;
+}
+
+.specialization {
+    font-weight: 600;
+    color: var(--color-soft-blue);
+    font-size: 1rem;
+}
+
+.stats {
+    margin-top: var(--spacing-xs);
+}
+
+.statItem {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.statLabel {
+    color: var(--color-charcoal);
+    opacity: 0.7;
+    font-size: 0.9rem;
+}
+
+.statValue {
+    font-weight: 700;
+    color: var(--color-deep-blue);
+}
+
+.description {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    color: var(--color-charcoal);
+    opacity: 0.8;
+    margin-top: 0.5rem;
+    /* Limit lines for clean look if necessary, but here we want full text for trust */
+}
+
+.badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: var(--spacing-md);
+}
+
+.badge {
+    background-color: var(--color-medical-white);
+    color: var(--color-soft-blue);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.3rem 0.6rem;
+    border-radius: 20px;
+    border: 1px solid var(--color-light-gray);
+}
+
+.highlightBadge {
+    background-color: var(--color-mint-green);
+    color: var(--color-pure-white);
+    border-color: var(--color-mint-green);
+}
+
+.doctorCard:hover .imagePlaceholder {
+    opacity: 0.9;
+}
+
+@media (max-width: 480px) {
+    .teamGrid {
+        grid-template-columns: 1fr;
+    }
+}

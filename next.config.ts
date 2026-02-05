@@ -7,8 +7,8 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   // For GitHub Pages - set basePath to your repo name
-  // basePath: "/brovchak-clinic",
-  // assetPrefix: "/brovchak-clinic/",
+  basePath: "/brovchak-clinic",
+  assetPrefix: "/brovchak-clinic/",
   trailingSlash: true,
 };
 

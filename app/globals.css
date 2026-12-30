@@ -1,31 +1,25 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500&display=swap');
-
-/* ====================================
-   CSS VARIABLES - DESIGN SYSTEM
-   ==================================== */
+@import "tailwindcss/theme";
+@import "tailwindcss/utilities";
 
 :root {
-  /* Primary Colors - Trust & Professionalism */
-  --color-deep-blue: #0A2463;
-  --color-soft-blue: #3E92CC;
-  --color-medical-white: #F8F9FA;
-  
-  /* Accent Colors - Premium & Health */
-  --color-mint-green: #5FB49C;
-  --color-warm-gold: #D4AF37;
-  --color-coral-cta: #FF6B6B;
-  
-  /* Neutrals */
-  --color-charcoal: #2D3436;
-  --color-light-gray: #DFE6E9;
-  --color-pure-white: #FFFFFF;
-  
-  /* Typography */
-  --font-heading: 'Inter', sans-serif;
-  --font-body: 'Inter', sans-serif;
-  --font-accent: 'Outfit', sans-serif;
-  
-  /* Spacing */
+  --color-deep-blue: #0a2463;
+  --color-soft-blue: #3e92cc;
+  --color-readable-blue: #216a9f;
+  --color-readable-teal: #276f5b;
+  --color-medical-white: #f8f9fa;
+
+  --color-mint-green: #5fb49c;
+  --color-warm-gold: #d4af37;
+  --color-coral-cta: #c63b4b;
+
+  --color-charcoal: #2d3436;
+  --color-light-gray: #dfe6e9;
+  --color-pure-white: #ffffff;
+
+  --font-heading: "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-accent: "Outfit", sans-serif;
+
   --spacing-xs: 0.5rem;
   --spacing-sm: 1rem;
   --spacing-md: 1.5rem;
@@ -33,39 +27,30 @@
   --spacing-xl: 3rem;
   --spacing-2xl: 4rem;
   --spacing-3xl: 6rem;
-  
-  /* Border Radius */
+
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 16px;
   --radius-xl: 24px;
-  
-  /* Shadows */
+
   --shadow-sm: 0 2px 8px rgba(10, 36, 99, 0.08);
   --shadow-md: 0 4px 16px rgba(10, 36, 99, 0.12);
   --shadow-lg: 0 8px 32px rgba(10, 36, 99, 0.16);
   --shadow-premium: 0 12px 48px rgba(10, 36, 99, 0.2);
-  
-  /* Transitions */
+
   --transition-fast: 0.2s ease;
   --transition-normal: 0.3s ease;
   --transition-slow: 0.5s ease;
-  
-  /* Container */
+
   --container-max-width: 1280px;
   --container-padding: 2rem;
 }
 
-/* Mobile container padding */
 @media (max-width: 768px) {
   :root {
     --container-padding: 1rem;
   }
 }
-
-/* ====================================
-   GLOBAL RESETS & BASE STYLES
-   ==================================== */
 
 * {
   margin: 0;
@@ -81,18 +66,19 @@ html {
 
 body {
   font-family: var(--font-body);
-  font-size: 16px;
+  font-size: 1rem;
   line-height: 1.6;
+  overflow-wrap: anywhere;
   color: var(--color-charcoal);
   background-color: var(--color-pure-white);
-  overflow-x: hidden;
 }
 
-/* ====================================
-   TYPOGRAPHY
-   ==================================== */
-
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-heading);
   font-weight: 700;
   line-height: 1.2;
@@ -146,10 +132,6 @@ p {
   font-family: var(--font-accent);
 }
 
-/* ====================================
-   CONTAINER & LAYOUT
-   ==================================== */
-
 .container {
   max-width: var(--container-max-width);
   margin: 0 auto;
@@ -167,12 +149,8 @@ p {
   }
 }
 
-/* ====================================
-   LINKS
-   ==================================== */
-
 a {
-  color: var(--color-soft-blue);
+  color: var(--color-readable-blue);
   text-decoration: none;
   transition: color var(--transition-fast);
 }
@@ -180,10 +158,6 @@ a {
 a:hover {
   color: var(--color-deep-blue);
 }
-
-/* ====================================
-   BUTTONS - Premium Design
-   ==================================== */
 
 .btn {
   display: inline-block;
@@ -200,7 +174,7 @@ a:hover {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--color-coral-cta) 0%, #ff5252 100%);
+  background: linear-gradient(135deg, var(--color-coral-cta) 0%, #b52e40 100%);
   color: var(--color-pure-white);
   box-shadow: var(--shadow-md);
 }
@@ -208,7 +182,7 @@ a:hover {
 .btn-primary:hover {
   transform: translateY(-2px);
   box-shadow: var(--shadow-lg);
-  background: linear-gradient(135deg, #ff5252 0%, var(--color-coral-cta) 100%);
+  background: linear-gradient(135deg, #b52e40 0%, var(--color-coral-cta) 100%);
 }
 
 .btn-secondary {
@@ -225,18 +199,14 @@ a:hover {
 
 .btn-outline {
   background-color: transparent;
-  color: var(--color-soft-blue);
-  border: 2px solid var(--color-soft-blue);
+  color: var(--color-readable-blue);
+  border: 2px solid var(--color-readable-blue);
 }
 
 .btn-outline:hover {
-  background-color: var(--color-soft-blue);
+  background-color: var(--color-readable-blue);
   color: var(--color-pure-white);
 }
-
-/* ====================================
-   CARDS - Premium Feel
-   ==================================== */
 
 .card {
   background-color: var(--color-pure-white);
@@ -256,12 +226,12 @@ a:hover {
   border: 1px solid var(--color-light-gray);
 }
 
-/* ====================================
-   FORM ELEMENTS
-   ==================================== */
-
-input, textarea, select {
+input,
+textarea,
+select {
   width: 100%;
+  min-width: 0;
+  max-width: 100%;
   padding: 0.875rem 1rem;
   font-family: var(--font-body);
   font-size: 1rem;
@@ -272,14 +242,17 @@ input, textarea, select {
   transition: all var(--transition-fast);
 }
 
-input:focus, textarea:focus, select:focus {
+input:focus,
+textarea:focus,
+select:focus {
   outline: none;
   border-color: var(--color-soft-blue);
   box-shadow: 0 0 0 3px rgba(62, 146, 204, 0.1);
 }
 
-input::placeholder, textarea::placeholder {
-  color: #95a5a6;
+input::placeholder,
+textarea::placeholder {
+  color: #59686b;
 }
 
 label {
@@ -289,10 +262,6 @@ label {
   color: var(--color-deep-blue);
   font-size: 0.875rem;
 }
-
-/* ====================================
-   UTILITY CLASSES
-   ==================================== */
 
 .text-center {
   text-align: center;
@@ -313,19 +282,31 @@ label {
   background: linear-gradient(135deg, var(--color-mint-green) 0%, #4fa88f 100%);
 }
 
-.mb-sm { margin-bottom: var(--spacing-sm); }
-.mb-md { margin-bottom: var(--spacing-md); }
-.mb-lg { margin-bottom: var(--spacing-lg); }
-.mb-xl { margin-bottom: var(--spacing-xl); }
+.mb-sm {
+  margin-bottom: var(--spacing-sm);
+}
+.mb-md {
+  margin-bottom: var(--spacing-md);
+}
+.mb-lg {
+  margin-bottom: var(--spacing-lg);
+}
+.mb-xl {
+  margin-bottom: var(--spacing-xl);
+}
 
-.mt-sm { margin-top: var(--spacing-sm); }
-.mt-md { margin-top: var(--spacing-md); }
-.mt-lg { margin-top: var(--spacing-lg); }
-.mt-xl { margin-top: var(--spacing-xl); }
-
-/* ====================================
-   ANIMATIONS
-   ==================================== */
+.mt-sm {
+  margin-top: var(--spacing-sm);
+}
+.mt-md {
+  margin-top: var(--spacing-md);
+}
+.mt-lg {
+  margin-top: var(--spacing-lg);
+}
+.mt-xl {
+  margin-top: var(--spacing-xl);
+}
 
 @keyframes fadeInUp {
   from {
@@ -370,7 +351,8 @@ label {
 }
 
 @keyframes pulse {
-  0%, 100% {
+  0%,
+  100% {
     opacity: 1;
   }
   50% {
@@ -378,21 +360,16 @@ label {
   }
 }
 
-/* Scroll reveal animation class */
 .reveal {
   opacity: 0;
   animation: fadeInUp 0.6s ease forwards;
 }
 
-/* ====================================
-   RESPONSIVE UTILITIES
-   ==================================== */
-
 @media (max-width: 1024px) {
   h1 {
     font-size: 2.5rem;
   }
-  
+
   h2 {
     font-size: 2rem;
   }
@@ -402,20 +379,16 @@ label {
   h1 {
     font-size: 2rem;
   }
-  
+
   h2 {
     font-size: 1.75rem;
   }
-  
+
   .btn {
     width: 100%;
     padding: 0.875rem 1.5rem;
   }
 }
-
-/* ====================================
-   ACCESSIBILITY
-   ==================================== */
 
 .sr-only {
   position: absolute;
@@ -429,13 +402,29 @@ label {
   border-width: 0;
 }
 
-/* Focus visible for keyboard navigation */
 *:focus-visible {
   outline: 2px solid var(--color-soft-blue);
   outline-offset: 2px;
 }
 
-/* Remove Tailwind (we're using custom CSS) */
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+button,
+label {
+  overflow-wrap: anywhere;
+}
+.btn {
+  max-width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  white-space: normal;
+}
+section[id] {
+  scroll-margin-top: calc(var(--header-height, 80px) + 12px);
+}

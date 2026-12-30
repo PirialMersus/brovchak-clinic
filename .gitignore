@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+/test-results/
+/playwright-report/
+
+/responsive-results/
+
+/docs/content-audit.md
+/docs/responsive-qa.md

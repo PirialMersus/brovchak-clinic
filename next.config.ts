@@ -6,9 +6,7 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  // For GitHub Pages - set basePath to your repo name
   basePath: "/brovchak-clinic",
-  assetPrefix: "/brovchak-clinic/",
   trailingSlash: true,
 };
 

@@ -1,40 +1,84 @@
 .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: var(--spacing-lg);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: var(--spacing-lg);
 }
 
 .card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: var(--spacing-sm);
-    min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--spacing-sm);
+  min-height: 160px;
 }
 
 .icon {
-    font-size: 3rem;
-    margin-bottom: var(--spacing-xs);
+  font-size: 3rem;
+  margin-bottom: var(--spacing-xs);
 }
 
 .title {
-    font-size: 1.125rem;
-    font-weight: 600;
-    color: var(--color-deep-blue);
-    margin-bottom: var(--spacing-xs);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-deep-blue);
+  margin-bottom: var(--spacing-xs);
 }
 
 .description {
-    font-size: 0.9375rem;
-    color: var(--color-charcoal);
-    opacity: 0.8;
-    margin-bottom: 0;
+  font-size: 0.9375rem;
+  color: var(--color-charcoal);
+  opacity: 0.8;
+  margin-bottom: 0;
 }
 
 @media (max-width: 768px) {
-    .grid {
-        grid-template-columns: 1fr;
-        gap: var(--spacing-md);
-    }
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--spacing-md);
+  }
+}
+
+.guarantees {
+  margin-top: var(--spacing-xl);
+  padding: var(--spacing-lg);
+  background: var(--color-pure-white);
+  border: 1px solid var(--color-light-gray);
+  border-radius: var(--radius-lg);
+}
+.guarantees summary {
+  color: var(--color-deep-blue);
+  font-weight: 700;
+  cursor: pointer;
+}
+.guarantees dl {
+  margin: var(--spacing-md) 0;
+}
+.guarantees dl div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.7fr);
+  align-items: start;
+  gap: 12px;
+  border-bottom: 1px solid var(--color-light-gray);
+  padding: 12px 0;
+}
+.guarantees dd {
+  margin: 0;
+  text-align: right;
+  min-width: 0;
+  font-weight: 600;
+  color: var(--color-deep-blue);
+}
+
+.grid > *,
+.card,
+.guarantees dt {
+  min-width: 0;
+}
+.guarantees dd {
+  overflow-wrap: anywhere;
+}
+
+.guarantees {
+  padding: clamp(0.75rem, 2vw, 2rem);
 }

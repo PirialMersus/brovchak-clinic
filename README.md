@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Brovchak Dental
 
-## Getting Started
+A portfolio landing page for Brovchak Dental, based on the existing project. This is an independent demo, not the clinic's official website.
 
-First, run the development server:
+## Development
 
-```bash
+Use Node.js 22.13 or newer.
+
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Build and serve the static site locally:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```sh
+npm run build
+npm run preview
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Open http://127.0.0.1:4388/brovchak-clinic/.
 
-## Learn More
+## Checks
 
-To learn more about Next.js, take a look at the following resources:
+```sh
+npm run typecheck
+npm run lint
+npm test
+npm run test:e2e
+npm run test:responsive
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The browser checks require Google Chrome. Responsive checks can also run with Playwright Firefox or WebKit when those engines are installed.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The booking form validates input and prepares a draft for the clinic's official Telegram account. It does not store or submit appointments automatically.
 
-## Deploy on Vercel
+The original portfolio media are retained. Official clinic videos are embedded through YouTube. Additional clinical images were not copied, and published prices are indicative.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+GitHub Pages deploys the static export when changes are pushed to main.

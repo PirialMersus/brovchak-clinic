@@ -1,192 +1,203 @@
 .footer {
-    background: linear-gradient(135deg, var(--color-deep-blue) 0%, #0a1942 100%);
-    color: var(--color-pure-white);
-    padding: var(--spacing-3xl) 0 0;
+  background: linear-gradient(135deg, var(--color-deep-blue) 0%, #0a1942 100%);
+  color: var(--color-pure-white);
+  padding: var(--spacing-3xl) 0 0;
 }
 
 .footerContainer {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: var(--spacing-xl);
-    margin-bottom: var(--spacing-2xl);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: clamp(1.25rem, 2.5vw, 3rem);
+  margin-bottom: var(--spacing-2xl);
 }
 
 .column {
-    display: flex;
-    flex-direction: column;
-    gap: var(--spacing-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  min-width: 0;
 }
 
 .column h4 {
-    font-size: 1.125rem;
-    font-weight: 600;
-    color: var(--color-pure-white);
-    margin-bottom: var(--spacing-xs);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-pure-white);
+  margin-bottom: var(--spacing-xs);
 }
 
-/* Logo */
 .logo {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
 }
 
 .logoIcon {
-    font-size: 2rem;
+  font-size: 2rem;
+  flex-shrink: 0;
 }
 
 .logoText {
-    display: flex;
-    flex-direction: column;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
 }
 
 .logoName {
-    font-family: var(--font-heading);
-    font-size: 1.25rem;
-    font-weight: 700;
-    color: var(--color-pure-white);
-    line-height: 1;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-pure-white);
+  line-height: 1;
+  overflow-wrap: anywhere;
 }
 
 .logoTagline {
-    font-size: 0.625rem;
-    color: var(--color-mint-green);
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
+  font-size: 0.625rem;
+  color: var(--color-mint-green);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
 }
 
 .tagline {
-    font-size: 0.9375rem;
-    opacity: 0.8;
-    line-height: 1.6;
+  font-size: 0.9375rem;
+  color: #e7f1fb;
+  line-height: 1.6;
 }
 
-/* Links */
 .links {
-    display: flex;
-    flex-direction: column;
-    gap: var(--spacing-xs);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
 }
 
 .link {
-    background: none;
-    border: none;
-    color: var(--color-pure-white);
-    text-align: left;
-    font-size: 0.9375rem;
-    cursor: pointer;
-    padding: 0.25rem 0;
-    opacity: 0.8;
-    transition: all var(--transition-fast);
+  background: none;
+  border: none;
+  color: var(--color-pure-white);
+  text-align: left;
+  font-size: 0.9375rem;
+  cursor: pointer;
+  padding: 0.45rem 0;
+  min-height: 44px;
+  transition: all var(--transition-fast);
 }
 
 .link:hover {
-    opacity: 1;
-    color: var(--color-mint-green);
-    padding-left: 0.5rem;
+  opacity: 1;
+  color: var(--color-mint-green);
+  padding-left: 0.5rem;
 }
 
-/* Contacts */
 .contacts {
-    display: flex;
-    flex-direction: column;
-    gap: var(--spacing-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
 }
 
 .contact {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    font-size: 0.9375rem;
-    color: var(--color-pure-white);
-    text-decoration: none;
-    opacity: 0.9;
-    transition: all var(--transition-fast);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9375rem;
+  color: var(--color-pure-white);
+  text-decoration: none;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  transition: color var(--transition-fast);
 }
 
 .contactIcon {
-    font-size: 1.125rem;
-    color: var(--color-mint-green);
-    width: 24px;
-    height: 24px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  font-size: 1.125rem;
+  color: var(--color-mint-green);
+  width: 1.5em;
+  height: 1.5em;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .contact:hover {
-    opacity: 1;
-    transform: translateX(4px);
+  opacity: 1;
+  text-decoration: underline;
 }
 
 .contact:hover .contactIcon {
-    transform: scale(1.1);
+  transform: scale(1.1);
 }
 
-/* Social */
 .social {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-top: var(--spacing-xs);
+  display: grid;
+  grid-template-columns: repeat(3, 44px);
+  gap: 0.75rem;
+  margin-top: var(--spacing-xs);
 }
 
 .socialLink {
-    width: 36px;
-    height: 36px;
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-decoration: none;
-    transition: all var(--transition-normal);
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all var(--transition-normal);
 }
 
 .socialIcon {
-    font-size: 1.25rem;
-    line-height: 1;
+  font-size: 1.25rem;
+  line-height: 1;
 }
 
 .socialLink:hover {
-    background: var(--color-mint-green);
-    transform: translateY(-3px);
-    box-shadow: 0 4px 12px rgba(95, 180, 156, 0.3);
+  background: var(--color-mint-green);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(95, 180, 156, 0.3);
 }
 
 .socialLink:hover .socialIcon {
-    transform: scale(1.1);
+  transform: scale(1.1);
 }
 
-/* Payment */
 .paymentTitle {
-    margin-top: var(--spacing-md);
+  margin-top: var(--spacing-md);
 }
 
 .payment {
-    font-size: 0.8125rem;
-    opacity: 0.7;
-    line-height: 1.6;
-    margin-bottom: 0.25rem;
+  font-size: 0.8125rem;
+  color: #e7f1fb;
+  line-height: 1.6;
+  margin-bottom: 0.25rem;
 }
 
-/* Bottom Bar */
 .bottom {
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-    padding: var(--spacing-lg) 0;
-    text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: var(--spacing-lg) 0;
+  text-align: center;
 }
 
 .bottom p {
-    font-size: 0.875rem;
-    opacity: 0.7;
-    margin-bottom: 0;
+  font-size: 0.875rem;
+  color: #e7f1fb;
+  margin-bottom: 0;
 }
 
-@media (max-width: 768px) {
-    .footerContainer {
-        grid-template-columns: 1fr;
-        gap: var(--spacing-lg);
-    }
+.contactValue {
+  min-width: 0;
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.footer p {
+  overflow-wrap: anywhere;
+}
+.payment a,
+.bottom a {
+  color: #e7f1fb;
+  text-decoration: underline;
+}
+.payment a:hover,
+.bottom a:hover {
+  color: var(--color-pure-white);
 }

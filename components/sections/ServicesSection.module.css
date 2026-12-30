@@ -1,116 +1,214 @@
 .servicesContainer {
-    display: grid;
-    grid-template-columns: 300px 1fr;
-    gap: var(--spacing-xl);
-    align-items: start;
+  display: grid;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  gap: var(--spacing-xl);
+  align-items: start;
 }
 
 .categoryNav {
-    display: flex;
-    flex-direction: column;
-    gap: var(--spacing-xs);
-    background-color: var(--color-medical-white);
-    padding: var(--spacing-md);
-    border-radius: var(--radius-lg);
-    position: sticky;
-    top: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  background-color: var(--color-medical-white);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-lg);
+  position: sticky;
+  top: 100px;
 }
 
 .categoryButton {
-    background: none;
-    border: none;
-    padding: 1rem;
-    text-align: left;
-    font-family: var(--font-heading);
-    font-size: 1rem;
-    font-weight: 500;
-    color: var(--color-charcoal);
-    cursor: pointer;
-    border-radius: var(--radius-sm);
-    transition: all var(--transition-fast);
-    border-left: 4px solid transparent;
+  background: none;
+  border: none;
+  padding: 1rem;
+  text-align: left;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-charcoal);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+  border-left: 4px solid transparent;
+  min-height: 44px;
+  max-width: 100%;
 }
 
 .categoryButton:hover {
-    background-color: rgba(62, 146, 204, 0.1);
-    color: var(--color-soft-blue);
+  background-color: rgba(62, 146, 204, 0.1);
+  color: var(--color-soft-blue);
 }
 
 .categoryButton.active {
-    background-color: var(--color-pure-white);
-    color: var(--color-deep-blue);
-    font-weight: 700;
-    border-left-color: var(--color-soft-blue);
-    box-shadow: var(--shadow-sm);
+  background-color: var(--color-pure-white);
+  color: var(--color-deep-blue);
+  font-weight: 700;
+  border-left-color: var(--color-soft-blue);
+  box-shadow: var(--shadow-sm);
 }
 
 .contentArea {
-    min-height: 400px;
+  min-height: 400px;
 }
 
 .servicesGrid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: var(--spacing-md);
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: var(--spacing-md);
 }
 
 .serviceCard {
-    height: 100%;
-    display: flex;
-    align-items: center;
-    padding: var(--spacing-md) !important;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: var(--spacing-md) !important;
 }
 
 .serviceContent {
-    display: flex;
-    align-items: center;
-    gap: var(--spacing-sm);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
 }
 
 .serviceIcon {
-    color: var(--color-mint-green);
-    font-weight: 700;
-    font-size: 1.25rem;
+  color: var(--color-mint-green);
+  font-weight: 700;
+  font-size: 1.25rem;
 }
 
 .serviceText {
-    font-size: 1rem;
-    font-weight: 500;
-    color: var(--color-charcoal);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-charcoal);
 }
 
 @media (max-width: 1024px) {
-    .servicesContainer {
-        grid-template-columns: 1fr;
-    }
+  .servicesContainer {
+    grid-template-columns: minmax(0, 1fr);
+  }
 
-    .categoryNav {
-        flex-direction: row;
-        overflow-x: auto;
-        padding: var(--spacing-sm);
-        position: static;
-        white-space: nowrap;
-        -ms-overflow-style: none;
-        scrollbar-width: none;
-    }
+  .categoryNav {
+    flex-direction: row;
+    overflow-x: auto;
+    padding: var(--spacing-sm);
+    position: static;
+    white-space: nowrap;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
 
-    .categoryNav::-webkit-scrollbar {
-        display: none;
-    }
+  .categoryNav::-webkit-scrollbar {
+    display: none;
+  }
 
-    .categoryButton {
-        padding: 0.75rem 1.25rem;
-        border-left: none;
-        border-bottom: 3px solid transparent;
-    }
+  .categoryButton {
+    padding: 0.75rem 1.25rem;
+    border-left: none;
+    border-bottom: 3px solid transparent;
+  }
 
-    .categoryButton.active {
-        border-bottom-color: var(--color-soft-blue);
-    }
+  .categoryButton.active {
+    border-bottom-color: var(--color-soft-blue);
+  }
 }
 
 @media (max-width: 768px) {
-    .servicesGrid {
-        grid-template-columns: 1fr;
-    }
+  .servicesGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.priceDetails {
+  margin-top: 32px;
+  padding: 22px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-light-gray);
+  background: var(--color-pure-white);
+}
+.priceDetails summary {
+  font-weight: 700;
+  color: var(--color-deep-blue);
+  cursor: pointer;
+}
+.priceDetails p {
+  margin-top: 12px;
+  font-size: 0.9rem;
+}
+.priceDetails dl {
+  margin: 18px 0;
+}
+.priceDetails dl div {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-light-gray);
+}
+.priceDetails dd {
+  margin: 0;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.priceGroups {
+  display: grid;
+  gap: 8px;
+  margin-top: 18px;
+}
+.priceGroup {
+  border: 1px solid var(--color-light-gray);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  background: var(--color-medical-white);
+}
+.priceGroup summary {
+  font-size: 0.95rem;
+}
+.priceGroup dl {
+  margin-bottom: 0;
+}
+.priceGroup dt {
+  overflow-wrap: anywhere;
+}
+.priceGroup dd {
+  white-space: normal;
+  max-width: 48%;
+  flex-shrink: 0;
+  text-align: right;
+}
+
+.servicesContainer > *,
+.contentArea,
+.servicesGrid > *,
+.serviceCard,
+.serviceText {
+  min-width: 0;
+}
+
+.priceDetails,
+.priceGroup {
+  min-width: 0;
+}
+.priceDetails dl div {
+  gap: 8px;
+}
+.priceDetails dt {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.priceDetails dd {
+  white-space: normal;
+  max-width: 48%;
+  overflow-wrap: anywhere;
+}
+
+.serviceContent {
+  width: 100%;
+  min-width: 0;
+}
+.serviceIcon {
+  flex-shrink: 0;
+}
+.serviceText {
+  flex: 1;
+  overflow-wrap: anywhere;
 }

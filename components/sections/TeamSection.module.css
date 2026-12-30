@@ -1,135 +1,200 @@
 .teamGrid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: var(--spacing-xl);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: var(--spacing-xl);
 }
 
 .doctorCard {
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-    padding: 0 !important;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0 !important;
 }
 
 .imageWrapper {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 4 / 5;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
 }
 
 .imagePlaceholder {
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(135deg, var(--color-deep-blue) 0%, var(--color-soft-blue) 100%);
-    display: flex;
-    align-items: flex-end;
-    padding: var(--spacing-md);
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--color-deep-blue) 0%, var(--color-soft-blue) 100%);
+  display: flex;
+  align-items: flex-end;
+  padding: var(--spacing-md);
 }
 
 .doctorImage {
-    object-fit: cover;
-    transition: transform var(--transition-slow);
+  object-fit: cover;
+  transition: transform var(--transition-slow);
 }
 
 .doctorCard:hover .doctorImage {
-    transform: scale(1.05);
+  transform: scale(1.05);
 }
 
 .titleBadge {
-    position: absolute;
-    bottom: var(--spacing-md);
-    left: var(--spacing-md);
-    z-index: 2;
-    background-color: var(--color-mint-green);
-    color: var(--color-pure-white);
-    padding: 0.4rem 0.8rem;
-    border-radius: var(--radius-sm);
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    box-shadow: var(--shadow-sm);
+  position: absolute;
+  bottom: var(--spacing-md);
+  left: var(--spacing-md);
+  z-index: 2;
+  background-color: var(--color-readable-teal);
+  color: var(--color-pure-white);
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  box-shadow: var(--shadow-sm);
 }
 
 .doctorInfo {
-    padding: var(--spacing-lg);
-    display: flex;
-    flex-direction: column;
-    gap: var(--spacing-sm);
+  padding: clamp(0.75rem, 2vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
 }
 
 .doctorInfo h3 {
-    font-size: 1.5rem;
-    color: var(--color-deep-blue);
-    margin-bottom: 0;
+  font-size: 1.5rem;
+  color: var(--color-deep-blue);
+  margin-bottom: 0;
 }
 
 .specialization {
-    font-weight: 600;
-    color: var(--color-soft-blue);
-    font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-soft-blue);
+  font-size: 1rem;
 }
 
 .stats {
-    margin-top: var(--spacing-xs);
+  margin-top: var(--spacing-xs);
 }
 
 .statItem {
-    display: flex;
-    gap: 0.5rem;
-    align-items: center;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
 }
 
 .statLabel {
-    color: var(--color-charcoal);
-    opacity: 0.7;
-    font-size: 0.9rem;
+  color: var(--color-charcoal);
+  opacity: 0.7;
+  font-size: 0.9rem;
 }
 
 .statValue {
-    font-weight: 700;
-    color: var(--color-deep-blue);
+  font-weight: 700;
+  color: var(--color-deep-blue);
 }
 
 .description {
-    font-size: 0.9375rem;
-    line-height: 1.6;
-    color: var(--color-charcoal);
-    opacity: 0.8;
-    margin-top: 0.5rem;
-    /* Limit lines for clean look if necessary, but here we want full text for trust */
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--color-charcoal);
+  opacity: 0.8;
+  margin-top: 0.5rem;
 }
 
 .badges {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-top: var(--spacing-md);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: var(--spacing-md);
 }
 
 .badge {
-    background-color: var(--color-medical-white);
-    color: var(--color-soft-blue);
-    font-size: 0.75rem;
-    font-weight: 600;
-    padding: 0.3rem 0.6rem;
-    border-radius: 20px;
-    border: 1px solid var(--color-light-gray);
+  background-color: var(--color-medical-white);
+  color: var(--color-soft-blue);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.3rem 0.6rem;
+  border-radius: 20px;
+  border: 1px solid var(--color-light-gray);
 }
 
 .highlightBadge {
-    background-color: var(--color-mint-green);
-    color: var(--color-pure-white);
-    border-color: var(--color-mint-green);
+  background-color: var(--color-readable-teal);
+  color: var(--color-pure-white);
+  border-color: var(--color-readable-teal);
 }
 
 .doctorCard:hover .imagePlaceholder {
-    opacity: 0.9;
+  opacity: 0.9;
 }
 
 @media (max-width: 480px) {
-    .teamGrid {
-        grid-template-columns: 1fr;
-    }
+  .teamGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.credentials {
+  margin-top: var(--spacing-xl);
+  padding: var(--spacing-lg);
+  background: var(--color-pure-white);
+  border: 1px solid var(--color-light-gray);
+  border-radius: var(--radius-lg);
+}
+.credentials summary {
+  color: var(--color-deep-blue);
+  font-weight: 700;
+  cursor: pointer;
+}
+.credentials > p {
+  margin-top: 16px;
+}
+.credentialGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: var(--spacing-md);
+  margin: var(--spacing-lg) 0;
+}
+.credentialCard {
+  border: 1px solid var(--color-light-gray);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  background: var(--color-medical-white);
+}
+.credentialDate {
+  color: var(--color-soft-blue);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.credentialCard h4 {
+  color: var(--color-deep-blue);
+  margin: 8px 0;
+  font-size: 1.05rem;
+}
+.credentialCard p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.teamGrid > *,
+.doctorCard,
+.doctorInfo,
+.credentialGrid > * {
+  min-width: 0;
+}
+.titleBadge {
+  max-width: calc(100% - 2 * var(--spacing-md));
+  overflow-wrap: anywhere;
+}
+.badge {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.credentials,
+.credentialCard {
+  padding: clamp(0.6rem, 2vw, 1.5rem);
+}
+.credentialDate,
+.description {
+  overflow-wrap: anywhere;
 }
